@@ -1,0 +1,7 @@
+DEMO REJECTION LETTER — SYNTHETIC EXAMPLE ONLY
+Claim reference: DEMO-CLAIM-001
+Insured: Sample Person
+Claim amount: INR 85,000
+Decision: Claim not approved at this stage.
+Reason stated: The submitted documents were insufficient to assess the admissibility of the expenses. Please provide itemized hospital bills and the discharge summary for further review.
+This fictional example is for software testing only. It is not an actual insurer communication.
