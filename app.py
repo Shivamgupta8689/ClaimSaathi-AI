@@ -1,12 +1,14 @@
 import streamlit as st
 from pathlib import Path
 import uuid
+import os
 from config import UPLOAD_DIR, MAX_FILE_MB, GEMINI_MODEL, GEMINI_API_KEY
 from database import init_db, create_claim, list_claims, get_claim, update_claim, get_events
 from document_processor import extract_text
 from rag_engine import index_policy
 from claim_workflows import explain_rejection, missing_documents, create_appeal, prevention_check
 from evaluation import blank_template
+from dotenv import load_dotenv
 
 load_dotenv()
 
