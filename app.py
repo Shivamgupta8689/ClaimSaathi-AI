@@ -8,6 +8,13 @@ from rag_engine import index_policy
 from claim_workflows import explain_rejection, missing_documents, create_appeal, prevention_check
 from evaluation import blank_template
 
+load_dotenv()
+
+GEMINI_API_KEY = st.secrets.get(
+    "GEMINI_API_KEY",
+    os.getenv("GEMINI_API_KEY", "")
+)
+
 st.set_page_config(page_title="ClaimSaathi AI", page_icon="🛡️", layout="wide")
 init_db()
 
